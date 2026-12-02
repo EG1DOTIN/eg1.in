@@ -29,6 +29,7 @@ APP_REPO_MAPPING = {
     "pyegclamui": "EG1DOTIN/pyEGClamUI",
     "marwadi-chess": "EG1DOTIN/mchess.eg1.in",
     "ulwai": "EG1DOTIN/ulwai",
+    "eg-lipi": "EG1DOTIN/eg-lipi",
 }
 
 

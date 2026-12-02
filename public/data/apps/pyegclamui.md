@@ -5,11 +5,11 @@ slug: "pyegclamui"
 category: "Security/Tools"
 product_type: "Desktop App"
 version:
-  version-string: "3.2.0"
+  version-string: "3.2.1"
   fetch-github: "false"
 active: "1"
 createdAt: "2026-10-01T00:00:00+05:30"
-updatedAt: "2026-11-10T23:26:05.259734+05:30"
+updatedAt: "2026-12-02T14:52:05.308782+05:30"
 icon: "./assets/img/apps/egav.png"
 short_description: "An open-source, cross-platform desktop GUI for ClamAV antivirus engine. Built with Python and PySide6 (Qt)."
 button1:
