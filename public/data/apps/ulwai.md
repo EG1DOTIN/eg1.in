@@ -9,7 +9,7 @@ version:
   fetch-github: "false"
 active: "1"
 createdAt: "2026-11-21T00:00:00+05:30"
-updatedAt: "2026-11-21T00:00:00+05:30"
+updatedAt: "2026-12-02T14:52:05.308782+05:30"
 icon: "./assets/img/apps/ulwai.png"
 webapp_link: "https://eg1.in/apps?title=ulwai"
 short_description: "A high-performance, native C++20 desktop & terminal AI agent operating strictly under 100 MB RAM with multi-engine support and zero runtime bloat."

@@ -1,5 +1,16 @@
 [
     {
+        "id": "update-2026-12-02-eg-lipi-v1-1-0",
+        "type": "app",
+        "title": "EG Lipi v1.1.0",
+        "date": "Dec 02, 2026",
+        "category": "APP",
+        "icon": "sparkles",
+        "badge": "New",
+        "description": "Published EG Lipi, a fast, portable cross-platform desktop utility combining 1,906 Unicode 16.0 emojis, 929 math & special characters, offline phonetic Hindi typing (with Akshar Board), and 100% offline neural translation.",
+        "link": "apps?title=eg-lipi"
+    },
+    {
         "id": "update-2026-11-21-ulwai-v2-0-0",
         "type": "app",
         "title": "ULWAI v2.0.0",
