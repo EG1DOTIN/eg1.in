@@ -11,12 +11,12 @@ active: "1"
 createdAt: "2026-11-21T00:00:00+05:30"
 updatedAt: "2026-12-10T13:26:35.640717+05:30"
 icon: "./assets/img/apps/ulwai.png"
-webapp_link: "https://eg1.in/apps?title=ulwai"
+# webapp_link: "https://eg1.in/apps?title=ulwai"
 short_description: "A high-performance, native C++20 desktop & terminal AI agent operating strictly under 100 MB RAM with multi-engine support and zero runtime bloat."
-button1:
-  WEBSITE: "https://eg1.in/apps?title=ulwai"
-  sameTab: "false"
-  icon: "icon-external-link"
+# button1:
+#   WEBSITE: "https://eg1.in/apps?title=ulwai"
+#   sameTab: "false"
+#   icon: "icon-external-link"
 button2:
   SOURCE: "https://github.com/EG1DOTIN/ulwai"
   sameTab: "false"
