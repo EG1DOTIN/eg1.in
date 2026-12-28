@@ -9,7 +9,7 @@ version:
   fetch-github: "false"
 active: "1"
 createdAt: "2026-11-01T00:00:00+05:30"
-updatedAt: "2026-12-13T16:41:09.080922+05:30"
+updatedAt: "2026-12-28T18:46:39.111349+05:30"
 icon: "./assets/img/apps/eg-web-core.webp"
 webapp_link: "https://web-core.eg1.in/"
 short_description: "Unified core React component library, design tokens, hooks, and services powering modern web applications across the EG1 ecosystem."
