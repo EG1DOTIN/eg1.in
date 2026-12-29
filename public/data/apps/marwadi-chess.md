@@ -9,7 +9,7 @@ version:
   fetch-github: "false"
 active: "1"
 createdAt: "2026-08-18T08:11:34.927000+00:00"
-updatedAt: "2026-12-28T18:46:39.111349+05:30"
+updatedAt: "2026-12-29T20:35:22.503652+05:30"
 icon: "./assets/img/apps/mchess-webapp.webp"
 webapp_link: "https://mchess.eg1.in/"
 short_description: "An open-source web application for playing and learning chess. It features online play, inspiring quotes, puzzles and more..."

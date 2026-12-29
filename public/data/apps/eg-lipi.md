@@ -9,7 +9,7 @@ version:
   fetch-github: "false"
 active: "1"
 createdAt: "2026-11-29T00:00:00+05:30"
-updatedAt: "2026-12-28T18:46:39.111349+05:30"
+updatedAt: "2026-12-29T20:35:22.503652+05:30"
 icon: "./assets/img/apps/eg-lipi.png"
 # webapp_link: "https://eg1.in/apps?title=eg-lipi"
 short_description: "A fast, portable desktop toolkit for Unicode 16.0 emojis, 929 math & special characters, offline phonetic Hindi typing, and 100% offline neural translation."

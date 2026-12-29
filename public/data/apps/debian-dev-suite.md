@@ -9,7 +9,7 @@ version:
   fetch-github: "false"
 active: "1"
 createdAt: "2026-11-15T00:00:00+05:30"
-updatedAt: "2026-12-28T18:46:39.111349+05:30"
+updatedAt: "2026-12-29T20:35:22.503652+05:30"
 icon: "./assets/img/apps/debian-dev-suite.png"
 # webapp_link: "https://eg1.in/apps?title=debian-dev-suite"
 short_description: "A modular, ultra-lightweight, 100% open-source, secure & privacy-focused developer environment toolkit for Debian & Unbuntu based linux distros."
